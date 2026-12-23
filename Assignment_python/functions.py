@@ -58,11 +58,7 @@ def display_profile(**kwargs):
         print(f"{key}: {value}")
 
 
-display_profile(
-    name="Pranav",
-    role="Software Developer",
-    department="Engineering"
-)
+display_profile(name="Pranav", role="Software Developer", department="Engineering")
 
 
 # combining parameters, args and kwargs
@@ -74,12 +70,7 @@ def generate_report(title, *scores, **details):
         print(f"{key}: {value}")
 
 
-generate_report(
-    "Performance Report",
-    85, 90, 95,
-    name="Pranav",
-    status="Passed"
-)
+generate_report("Performance Report", 85, 90, 95, name="Pranav",status="Passed")
 
 
 # returning multiple values
